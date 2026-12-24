@@ -42,6 +42,18 @@ Turn any AI into an award-level website and landing page designer with cinematic
 
 Creators, freelancers, developers, marketers and business owners who want professional results from AI without writing complex prompts from scratch.
 
+## 📋 Brief Checklist: Five Inputs That Sharpen the Design
+
+Before asking for a design, include these five things in your prompt:
+
+1. **Audience and offer** — who it is for and the one action they should take.
+2. **Real assets** — logo, product photos, or testimonials you actually have, so nothing is invented.
+3. **Two reference sites** you admire, with one sentence on what to borrow from each.
+4. **Constraints** — brand colors, required sections, and anything that must not change.
+5. **Success metric** — bookings, signups, or sales, so layout choices serve a measurable goal.
+
+---
+
 ## 🔗 More Free Skills by MegaArtAiKing
 
 - [Make Any AI Model 10x Smarter — Universal Brain Skill](https://github.com/megaartaiking-cmd/universal-ai-upgrade)
