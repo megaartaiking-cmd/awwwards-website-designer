@@ -66,6 +66,21 @@ Before asking for a design, include these five things in your prompt:
 
 **Keywords:** website-design, ui-design, ux, awwwards, landing-page, tailwind, react, elementor, seo, web-design
 
+
+---
+
+## 🔍 Reviewing the First Draft: A 10-Minute Visual QA Pass
+
+Before asking for a redesign, review the first draft at three sizes — phone (~390px), tablet (~768px), and desktop (~1440px) — and note only what breaks:
+
+1. **First screen:** Is the headline readable without zooming, and is the primary CTA visible without scrolling on mobile?
+2. **Overflow:** Scroll sideways; any horizontal scroll usually means a fixed-width element or an oversized decorative shape needs `max-width: 100%` or `overflow-x: hidden` on its section.
+3. **Tap targets:** Buttons and links should be at least ~44px tall on touch screens, with clear space between adjacent links.
+4. **Contrast:** Check body text over images and gradients — cinematic overlays often make small text fail contrast even when the hero looks fine.
+5. **Motion:** With `prefers-reduced-motion` enabled (or animations disabled), the page should still show all content — nothing should stay hidden waiting for a scroll trigger.
+
+Send the agent the list of failures with the viewport width for each, rather than a general "make it better" — specific widths and symptoms get fixed in one pass instead of traded against each other.
+
 Created by **MegaArtAiKing** ([@megaartaiking-cmd](https://github.com/megaartaiking-cmd)) · Also available free on [Agensi.io](https://www.agensi.io)
 
 ⭐ If this skill helps you, star the repo — it helps other creators find it.
